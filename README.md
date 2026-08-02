@@ -118,17 +118,9 @@ Dual-channel AXI4 DMA controller with a self-checking SystemVerilog testbench, b
 
 <br>
 
-## 🏆 Leadership & Achievements
-
-- **Vice President, ECSA** — organized FPGA/RTL/embedded systems workshops for 100+ members; launched the "Zap It Up" competition series (+40% participation); coordinated 3+ inter-college technical events for 200+ participants each.
-- **Pratibha Puraskar — State Rank 19**: Karnataka Government merit award for top-performing PUC students statewide.
-- Maintain public RTL/FPGA repositories with detailed documentation, testbenches, and simulation waveforms for reproducibility.
-
-<br>
-
 ## 🎓 Education
 
-**B.E., Electronics and Communication Engineering** — Bangalore Institute of Technology (2023 – 2027), CGPA 8.5/10.0
+**B.E., Electronics and Communication Engineering** — Bangalore Institute of Technology
 
 <br>
 
