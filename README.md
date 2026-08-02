@@ -22,8 +22,6 @@
 
 I'm an Electronics and Communication Engineering student focused on **RTL design and functional verification** — writing synthesizable Verilog/SystemVerilog and carrying it through real FPGA and ASIC front-end flows, not just simulation. My projects go from testbench to tapeout: RTL → synthesis → physical design → GDSII, using open-source Sky130 tooling.
 
-Currently serving as **Vice President of ECSA** (Electronics & Communication Students Association), where I run FPGA and RTL design workshops for 100+ members and lead the "Zap It Up" competition series.
-
 - 🔭 Currently building hardware accelerators and digital IC design flows (Verilog/SystemVerilog → Sky130 GDSII)
 - 🌱 Deepening expertise in RTL-to-GDSII physical design (synthesis, floorplanning, place-and-route, STA)
 - 🎯 Targeting frontend VLSI roles — **RTL Design** and **Design Verification**
@@ -107,7 +105,7 @@ Synthesizable, parameterized full-duplex UART controller with configurable baud-
 </td>
 <td width="50%" valign="top">
 
-### DMA Controller
+### [DMA Controller](https://github.com/shreenxdhi/DMA-Controller))
 **SystemVerilog · AXI4**
 
 Dual-channel AXI4 DMA controller with a self-checking SystemVerilog testbench, built around a full study of the AXI4 protocol's five channels.
