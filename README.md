@@ -105,7 +105,7 @@ Synthesizable, parameterized full-duplex UART controller with configurable baud-
 </td>
 <td width="50%" valign="top">
 
-### [DMA Controller](https://github.com/shreenxdhi/DMA-Controller))
+### [DMA Controller](https://github.com/shreenxdhi/DMA-Controller)
 **SystemVerilog · AXI4**
 
 Dual-channel AXI4 DMA controller with a self-checking SystemVerilog testbench, built around a full study of the AXI4 protocol's five channels.
