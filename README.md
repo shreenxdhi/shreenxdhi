@@ -123,26 +123,21 @@ Dual-channel AXI4 DMA controller with a self-checking SystemVerilog testbench, b
 <br>
 
 ## 📊 GitHub Stats
-
+ 
 <div align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=shreenxdhi&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=58A6FF&icon_color=58A6FF" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=shreenxdhi&show_icons=true&count_private=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=58A6FF&icon_color=58A6FF" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shreenxdhi&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=58A6FF" />
 </div>
-
 <div align="center">
 <img src="https://streak-stats.demolab.com?user=shreenxdhi&theme=dark&hide_border=true&background=0d1117&ring=58A6FF&fire=58A6FF" />
 </div>
-
 <div align="center">
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=shreenxdhi&theme=react-dark&hide_border=true&bg_color=0d1117&color=58A6FF&line=58A6FF&point=ffffff" />
 </div>
-
 <br>
-
 <div align="center">
-
 ![Profile Views](https://komarev.com/ghpvc/?username=shreenxdhi&color=58A6FF&style=flat-square&label=Profile+Views)
-
+ 
 *Last updated: August 2026*
-
+ 
 </div>
