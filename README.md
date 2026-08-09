@@ -4,6 +4,7 @@
 
 ### RTL Design & Verification | Digital IC Design | FPGA → ASIC
 
+<a href="https://shreenidhi.tech"><img src="https://img.shields.io/badge/Portfolio-58A6FF?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 <a href="https://www.linkedin.com/in/shreenidhiv/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:shreenidhiv17@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <a href="https://github.com/shreenxdhi"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
@@ -105,7 +106,7 @@ Synthesizable, parameterized full-duplex UART controller with configurable baud-
 </td>
 <td width="50%" valign="top">
 
-### [DMA Controller](https://github.com/shreenxdhi/DMA-Controller)
+### DMA Controller
 **SystemVerilog · AXI4**
 
 Dual-channel AXI4 DMA controller with a self-checking SystemVerilog testbench, built around a full study of the AXI4 protocol's five channels.
@@ -116,28 +117,27 @@ Dual-channel AXI4 DMA controller with a self-checking SystemVerilog testbench, b
 
 <br>
 
-## 🎓 Education
-
-**B.E., Electronics and Communication Engineering** — Bangalore Institute of Technology
-
-<br>
-
 ## 📊 GitHub Stats
- 
+
 <div align="center">
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=shreenxdhi&show_icons=true&count_private=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=58A6FF&icon_color=58A6FF" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shreenxdhi&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=58A6FF" />
 </div>
+
 <div align="center">
 <img src="https://streak-stats.demolab.com?user=shreenxdhi&theme=dark&hide_border=true&background=0d1117&ring=58A6FF&fire=58A6FF" />
 </div>
+
 <div align="center">
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=shreenxdhi&theme=react-dark&hide_border=true&bg_color=0d1117&color=58A6FF&line=58A6FF&point=ffffff" />
 </div>
+
 <br>
+
 <div align="center">
+
 ![Profile Views](https://komarev.com/ghpvc/?username=shreenxdhi&color=58A6FF&style=flat-square&label=Profile+Views)
- 
+
 *Last updated: August 2026*
- 
+
 </div>
