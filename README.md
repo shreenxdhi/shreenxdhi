@@ -14,14 +14,14 @@
 <br>
 
 <div align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=RTL+Design+%7C+Functional+Verification;Verilog+%2F+SystemVerilog;FPGA+to+ASIC+%E2%80%94+RTL-to-GDSII;Building+silicon-ready+digital+logic" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=RTL+Design+%7C+Functional+Verification;Verilog+%2F+SystemVerilog;FPGA+and+Sky130+ASIC+Flows;Building+digital+logic" alt="Typing SVG" />
 </div>
 
 <br>
 
 ## About Me
 
-I'm an Electronics and Communication Engineering student focused on **RTL design and functional verification** — writing synthesizable Verilog/SystemVerilog and carrying it through real FPGA and ASIC front-end flows, not just simulation. My projects go from testbench to tapeout: RTL → synthesis → physical design → GDSII, using open-source Sky130 tooling.
+I'm an Electronics and Communication Engineering student focused on **RTL design and functional verification** — writing synthesizable Verilog/SystemVerilog and carrying it through real FPGA and ASIC front-end flows, not just simulation. I simulate and verify my designs, and run synthesis and physical design with open-source Sky130 tooling.
 
 - 🔭 Currently building hardware accelerators and digital IC design flows (Verilog/SystemVerilog → Sky130 GDSII)
 - 🌱 Deepening expertise in RTL-to-GDSII physical design (synthesis, floorplanning, place-and-route, STA)
@@ -80,10 +80,10 @@ I'm an Electronics and Communication Engineering student focused on **RTL design
 <tr>
 <td width="50%" valign="top">
 
-### [QVision — Hardware-Accelerated QR Engine](https://github.com/shreenxdhi/QVision)
-**Verilog · FPGA (Spartan-3) · Reed-Solomon ECC · LibreLane · Sky130 · VGA**
+### [QVision — Hardware QR Encoder](https://github.com/shreenxdhi/QVision/tree/sub)
+**Verilog · FPGA (Zynq-7000) · Reed-Solomon ECC · UART · VGA**
 
-RTL modules — UART receiver, Reed-Solomon ECC decoder, dual-port framebuffer controller with 640×480 @ 60 Hz VGA output — for a real-time, FPGA-deployed QR decoding pipeline. Carried through a complete **RTL-to-GDSII flow** on LibreLane/Sky130 to a taped-out layout.
+QR code encoder in Verilog with UART input and 640×480 VGA output. Supports versions 1–40, four error-correction levels and four data modes. Checked against a Python golden model, and meets 100 MHz timing in Vivado.
 
 </td>
 <td width="50%" valign="top">
@@ -91,7 +91,7 @@ RTL modules — UART receiver, Reed-Solomon ECC decoder, dual-port framebuffer c
 ### [Streaming Image Processing Accelerator](https://github.com/shreenxdhi/Image-Processing-Hardware)
 **Verilog · SystemVerilog · Yosys · OpenROAD · Sky130**
 
-Pipelined Sobel edge-detection accelerator verified against a Python/OpenCV golden model with **zero pixel mismatches** across 222,720 pixels. Synthesized to Sky130 HD (79,968 cells) and closed timing in OpenROAD at 33 MHz with 0.87 ns setup slack.
+Streaming Sobel edge-detection accelerator verified against a Python/OpenCV golden model with **zero pixel mismatches** across 222,720 pixels. Synthesized to Sky130 HD (79,968 cells) and run through OpenROAD placement, clock-tree synthesis and global routing.
 
 </td>
 </tr>
@@ -109,7 +109,7 @@ Synthesizable, parameterized full-duplex UART controller with configurable baud-
 ### [DMA Controller](https://github.com/shreenxdhi/DMA-Controller)
 **Verilog · AXI4**
 
-Dual-channel AXI4 DMA controller with a self-checking SystemVerilog testbench, built around a full study of the AXI4 protocol's five channels.
+Team project: dual-channel AXI4 DMA controller. My part: FIFO and S2MM-channel testbenches, RTL bit-width fixes and Vivado Tcl scripts.
 
 </td>
 </tr>
@@ -138,6 +138,6 @@ Dual-channel AXI4 DMA controller with a self-checking SystemVerilog testbench, b
 
 ![Profile Views](https://komarev.com/ghpvc/?username=shreenxdhi&color=58A6FF&style=flat-square&label=Profile+Views)
 
-*Last updated: August 2026*
+*Last updated: January 2027*
 
 </div>
